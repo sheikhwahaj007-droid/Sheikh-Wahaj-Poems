@@ -1,1 +1,66 @@
-<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Sheikh Wahaj Poetry</title>\n    <link rel=\"stylesheet\" href=\"styles.css\">\n</head>\n<body>\n    <header>\n        <nav>\n            <ul>\n                <li><a href=\"#home\">Home</a></li>\n                <li><a href=\"#poems\">Poems</a></li>\n                <li><a href=\"#about\">About</a></li>\n                <li><a href=\"#contact\">Contact</a></li>\n            </ul>\n        </nav>\n    </header>\n    <section id=\"hero\">\n        <h1>Welcome to Sheikh Wahaj's Poetry</h1>\n        <p>Explore the beauty of poetry and immerse yourself in the art of words.</p>\n        <input type=\"text\" id=\"search\" placeholder=\"Search poems...\">\n    </section>\n    <section id=\"poems\">\n        <h2>Featured Poems</h2>\n        <div class=\"poem-display\">\n            <article>\n                <h3>Poem Title 1</h3>\n                <p>This is a sample excerpt from the first poem.</p>\n            </article>\n            <article>\n                <h3>Poem Title 2</h3>\n                <p>This is a sample excerpt from the second poem.</p>\n            </article>\n        </div>\n    </section>\n    <footer>\n        <p>&copy; 2026 Sheikh Wahaj. All rights reserved.</p>\n    </footer>\n</body>\n</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Poetry Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Advanced Poetry Website</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#poems">Poems</a></li>
+                <li><a href="#search">Search</a></li>
+                <li><a href="#admin">Admin Panel</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="poems">
+            <h2>All Poems</h2>
+            <!-- Poems will be dynamically loaded here -->
+        </section>
+        <section id="search">
+            <h2>Search Poems</h2>
+            <input type="text" id="searchInput" placeholder="Search poems...">
+            <button onclick="searchPoems()">Search</button>
+        </section>
+        <section id="audio">
+            <h2>Audio Player</h2>
+            <audio controls>
+                <source src="audio/poem.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+        </section>
+        <section id="themes">
+            <h2>Themes</h2>
+            <p>Explore themes of the poems.</p>
+        </section>
+        <section id="explanations">
+            <h2>Explanations</h2>
+            <p>Detailed explanations of the poems.</p>
+        </section>
+        <section id="summaries">
+            <h2>Summaries</h2>
+            <p>Brief summaries of the poems.</p>
+        </section>
+        <section id="admin">
+            <h2>Admin Panel</h2>
+            <form>
+                <label for="poemTitle">Poem Title:</label>
+                <input type="text" id="poemTitle" required>
+                <label for="poemContent">Poem Content:</label>
+                <textarea id="poemContent" required></textarea>
+                <button type="submit">Add Poem</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Advanced Poetry Website</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
